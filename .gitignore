@@ -1,0 +1,32 @@
+# -----------------------------
+# Ignore virtual environments
+# -----------------------------
+emotion/
+venv/
+
+# -----------------------------
+# Ignore everything by default
+# -----------------------------
+*
+
+# -----------------------------
+# Allow root-level files
+# -----------------------------
+!.gitignore
+!README.md
+!app.py
+!requirements.txt
+
+# -----------------------------
+# Allow folders explicitly
+# -----------------------------
+!Prediction/
+!Training/
+!templates/
+
+# -----------------------------
+# Allow contents of folders
+# -----------------------------
+!Prediction/**
+!Training/**
+!templates/**
